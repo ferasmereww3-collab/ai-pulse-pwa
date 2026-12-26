@@ -1,0 +1,20 @@
+{
+  "name": "نبض الذكاء — أخبار الذكاء الاصطناعي اليومية",
+  "short_name": "نبض الذكاء",
+  "description": "أحدث أخبار وتطورات وتصريحات OpenAI وAnthropic وGoogle وxAI وDeepSeek بأسلوب الريلز السريع",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090B10",
+  "theme_color": "#090B10",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

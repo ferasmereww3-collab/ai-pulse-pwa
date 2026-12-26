@@ -1,0 +1,9 @@
+{
+  "name": "ai-pulse-pwa",
+  "version": "1.0.0",
+  "description": "AI News Reels PWA — OpenAI, Anthropic, Google, xAI (Grok), DeepSeek",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
