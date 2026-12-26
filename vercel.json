@@ -1,10 +1,5 @@
 {
   "version": 2,
-  "functions": {
-    "api/news.js": {
-      "maxDuration": 30
-    }
-  },
   "headers": [
     {
       "source": "/sw.js",
